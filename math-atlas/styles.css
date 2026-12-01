@@ -1,0 +1,65 @@
+body.math-atlas {
+  --background: #f5f7fc;
+  --surface: #ffffff;
+  --ink: #19273e;
+  --muted: #536176;
+  --green: #2c51a3;
+  --green-soft: #eaf0fc;
+  --border: #d9e0ec;
+  --shadow: none;
+  background: var(--background);
+  font-size: 1rem;
+}
+.math-atlas a { text-underline-offset: .2em; }
+.math-atlas a:hover { color: #173775; }
+.math-atlas a:focus-visible, .math-atlas summary:focus-visible { outline: 3px solid #2c51a3; outline-offset: 5px; border-radius: 3px; }
+.math-atlas .skip-link { position: absolute; top: -5rem; left: 1rem; padding: .6rem 1rem; background: #19273e; color: white; z-index: 2; }
+.math-atlas .skip-link:focus { top: 1rem; }
+.math-atlas .site-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; border-color: var(--border); }
+.math-atlas .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--ink); font-weight: 700; letter-spacing: -.02em; }
+.math-atlas .brand img { width: 42px; height: 42px; border-radius: 11px; }
+.math-atlas .site-nav { display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: .9375rem; }
+.math-atlas .site-nav a { padding-block: .4rem; text-decoration: none; }
+.math-atlas .site-nav a:hover, .math-atlas .site-nav a[aria-current="page"] { text-decoration: underline; }
+.math-atlas .eyebrow { font-size: .875rem; letter-spacing: .12em; font-weight: 700; }
+.math-atlas h1 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-weight: 400; line-height: 1.12; }
+.math-atlas h2 { font-weight: 650; letter-spacing: -.02em; }
+.math-atlas .content-card { background: var(--surface); border-radius: 18px; }
+.math-atlas .content-card p, .math-atlas .content-card li { color: #34435a; }
+.math-atlas .content-card section { margin-top: 2.4rem; scroll-margin-top: 1.5rem; }
+.math-atlas .content-card section:first-of-type { margin-top: 2rem; }
+.math-atlas .content-card h2 { font-size: 1.45rem; }
+.math-atlas .content-card h3 { font-size: 1.125rem; }
+.math-atlas .meta { font-size: .9375rem; }
+.math-atlas .home-hero { display: grid; grid-template-columns: minmax(0, 1fr) 170px; gap: 3rem; align-items: center; max-width: none; }
+.math-atlas .hero-icon { width: 170px; height: 170px; border-radius: 24%; border: 1px solid #e6e5e4; }
+.math-atlas .hero .lead { margin-bottom: 0; }
+.math-atlas .button { background: var(--green); font-weight: 650; overflow-wrap: anywhere; }
+.math-atlas .button:hover { background: #173775; color: #ffffff; }
+.math-atlas .link-list { margin-top: 1.5rem; gap: 0; }
+.math-atlas .link-list a { display: block; padding: 1.2rem 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; font-weight: 650; }
+.math-atlas .link-list a:last-child { border-bottom: 1px solid var(--border); }
+.math-atlas .link-list span { display: block; margin-top: .3rem; color: var(--muted); font-weight: 400; }
+.math-atlas .notice { background: #edf2fc; border-left-color: #6f8ac5; }
+.math-atlas .contents { display: flex; flex-wrap: wrap; gap: .45rem 1.3rem; padding-block: 1rem; border-block: 1px solid var(--border); font-size: .9375rem; }
+.math-atlas .faq { border-top: 1px solid var(--border); }
+.math-atlas .faq details { padding: 1.1rem 0; border-bottom: 1px solid var(--border); }
+.math-atlas .faq summary { cursor: pointer; font-size: 1.0625rem; font-weight: 600; }
+.math-atlas .faq summary::marker { color: var(--green); }
+.math-atlas .faq details p:last-child { margin-bottom: 0; }
+.math-atlas .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; border-color: var(--border); font-size: .9375rem; }
+.math-atlas .site-footer p { margin: 0; }
+.math-atlas .footer-links { display: flex; flex-wrap: wrap; gap: 1.1rem; }
+@media (max-width: 620px) {
+  .math-atlas .site-header { align-items: flex-start; flex-direction: column; gap: .75rem; }
+  .math-atlas .home-hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .math-atlas .hero-icon { width: 88px; height: 88px; grid-row: 1; border-radius: 22px; }
+  .math-atlas .content-card { padding: 24px 20px; }
+  .math-atlas .site-nav { gap: 1.1rem; }
+}
+@media print {
+  .math-atlas { background: white; }
+  .math-atlas .site-nav, .math-atlas .contents, .math-atlas .skip-link { display: none; }
+  .math-atlas .page-shell { padding-block: 1rem; }
+  .math-atlas .content-card { padding: 0; border: 0; }
+}
